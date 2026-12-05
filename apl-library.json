@@ -1,0 +1,20 @@
+{
+  "name": "textual_universal_directorytree",
+  "package": "textual-universal-directorytree",
+  "version": "1.0.0",
+  "title": "مكتبة textual_universal_directorytree — مكتبة textual_universal_directorytree للغة APL للغة APL",
+  "description": "مكتبة textual_universal_directorytree للغة APL. كلمات عربية للغة APL تلف حزمة textual_universal_directorytree.",
+  "entry": "textual_universal_directorytree_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textual-universal-directorytree"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textual_universal_directorytree"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textual_universal_directorytree"
+}
